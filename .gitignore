@@ -1,0 +1,28 @@
+# Node / NPM
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build / Dist
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Env
+.env
+
+# Local server logs
+*.log
+
+# Mac
+*.DS_Store
+
+# Optional: if you put db.json / sparrest inside this repo
+db.json
